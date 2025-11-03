@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Small Intestine Pathology Quiz</title>
+    <!-- Loading Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Custom styles */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .quiz-container {
+            max-width: 1000px;
+            margin: 2rem auto;
+            padding: 2rem;
+            background-color: #f9fafb;
+            border-radius: 16px;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+        }
+        .question-card {
+            background-color: #ffffff;
+            border-radius: 12px;
+            padding: 1.5rem 2rem;
+            margin-bottom: 1.5rem;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+            transition: all 0.3s ease-in-out;
+        }
+        .question-card:hover {
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            transform: translateY(-2px);
+        }
+        .question-text {
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: #1f2937;
+            margin-bottom: 1rem;
+        }
+        .option {
+            display: block;
+            background-color: #f3f4f6;
+            padding: 0.75rem 1rem;
+            border-radius: 8px;
+            margin-bottom: 0.5rem;
+            cursor: pointer;
+            transition: all 0.2s ease-in-out;
+            border: 2px solid transparent;
+        }
+        .option:hover {
+            background-color: #e5e7eb;
+        }
+        .option.selected {
+            background-color: #dbeafe;
+            border-color: #3b82f6;
+        }
+        .option.correct {
+            background-color: #d1fae5;
+            border-color: #10b981;
+            font-weight: 600;
+        }
+        .option.incorrect {
+            background-color: #fee2e2;
+            border-color: #ef4444;
+            font-weight: 600;
+        }
+        .btn {
+            padding: 0.6rem 1.2rem;
+            border-radius: 8px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s ease-in-out;
+            border: none;
+            margin-top: 1rem;
+        }
+        .btn-show {
+            background-color: #3b82f6;
+            color: white;
+        }
+        .btn-show:hover {
+            background-color: #2563eb;
+        }
+        .btn-reset {
+            background-color: #ef4444;
+            color: white;
+        }
+        .btn-reset:hover {
+            background-color: #dc2626;
+        }
+        .section-title {
+            font-size: 1.75rem;
+            font-weight: 700;
+            color: #111827;
+            border-bottom: 3px solid #3b82f6;
+            padding-bottom: 0.5rem;
+            margin-top: 2.5rem;
+            margin-bottom: 1.5rem;
+        }
+        .navbar {
+            background-color: #ffffff;
+            padding: 1rem 2rem;
+            border-radius: 12px;
+            margin-bottom: 2rem;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 0.5rem;
+        }
+        .nav-link {
+            padding: 0.5rem 1rem;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 500;
+            color: #374151;
+            transition: all 0.2s ease-in-out;
+        }
+        .nav-link:hover {
+            background-color: #f3f4f6;
+            color: #111827;
+        }
+    </style>
+</head>
+<body class="bg-gray-100">
+
+    <div class="quiz-container">
+        <header class="text-center mb-8">
+            <h1 class="text-4xl font-extrabold text-gray-900 mb-2">Small Intestine Pathology</h1>
+            
+            <button id="resetAllBtn" class="btn btn-reset mt-4">Reset All Answers</button>
+        </header>
+
+        <!-- Navigation Bar -->
+        <nav class="navbar">
+            <a href="#congenital" class="nav-link">Congenital</a>
+            <a href="#vascular" class="nav-link">Vascular & Obstructive</a>
+            <a href="#malabsorption" class="nav-link">Malabsorption</a>
+            <a href="#inflammatory" class="nav-link">Infectious & Inflammatory</a>
+        </nav>
+
+        <!-- Section 1: Congenital Anomalies -->
+        <section id="congenital">
+            <h2 class="section-title">Part 1: Congenital Anomalies</h2>
+            
+            <div class="question-card" data-correct="d">
+                <p class="question-text">Meckel's diverticulum is described by the 'Rule of 2s'. Which of the following statements is part of this rule?</p>
+                <label class="option"><input type="radio" name="q4" class="hidden">It is a false diverticulum involving two layers of the bowel wall.</label>
+                <label class="option"><input type="radio" name="q4" class="hidden">It occurs in 20% of the population.</label>
+                <label class="option"><input type="radio" name="q4" class="hidden">Symptoms most commonly present in the second decade of life.</label>
+                <label class="option"><input type="radio" name="q4" class="hidden">It is typically located 2 feet from the ileocecal valve.</label>
+                <button class="btn btn-show">Show Answer</button>
+            </div>
+
+            <div class="question-card" data-correct="a">
+                <p class="question-text">A newborn with Down syndrome presents with bilious vomiting and abdominal distension. An X-ray reveals a 'double-bubble sign'. What is the underlying embryological cause of this condition?</p>
+                <label class="option"><input type="radio" name="q8" class="hidden">Congenital failure of the small bowel to canalize</label>
+                <label class="option"><input type="radio" name="q8" class="hidden">Failure of the vitelline duct to involute</label>
+                <label class="option"><input type="radio" name="q8" class="hidden">Outpouching of all three layers of the bowel wall</label>
+                <label class="option"><input type="radio" name="q8" class="hidden">Incomplete rotation of the midgut around the superior mesenteric artery</label>
+                <button class="btn btn-show">Show Answer</button>
+            </div>
+        </section>
+
+        <!-- Section 2: Vascular & Obstructive Disorders -->
+        <section id="vascular">
+            <h2 class="section-title">Part 2: Vascular & Obstructive Disorders</h2>
+
+            <div class="question-card" data-correct="c">
+                <p class="question-text">An elderly patient with severe atherosclerosis develops acute, severe abdominal pain and bloody diarrhea. A transmural infarction of the small bowel is suspected. Which event is the most likely cause?</p>
+                <label class="option"><input type="radio" name="q1" class="hidden">Twisting of the bowel around its mesentery</label>
+                <label class="option"><input type="radio" name="q1" class="hidden">Lactase deficiency in the brush border</label>
+                <label class="option"><input type="radio" name="q1" class="hidden">Arterial embolism from cardiac vegetation</label>
+                <label class="option"><input type="radio" name="q1" class="hidden">Marked systemic hypotension from shock</label>
+                <button class="btn btn-show">Show Answer</button>
+            </div>
+
+            <div class="question-card" data-correct="d">
+                <p class="question-text">A 2-year-old child presents with intermittent abdominal pain and stools described as 'currant jelly'. This is most likely caused by an intussusception. What is the most common 'leading edge' for this condition in children?</p>
+                <label class="option"><input type="radio" name="q5" class="hidden">A malignant tumor</label>
+                <label class="option"><input type="radio" name="q5" class="hidden">A Meckel's diverticulum</label>
+                <label class="option"><input type="radio" name="q5" class="hidden">Surgical adhesions</label>
+                <label class="option"><input type="radio" name="q5" class="hidden">Lymphoid hyperplasia</label>
+                <button class="btn btn-show">Show Answer</button>
+            </div>
+        </section>
+
+        <!-- Section 3: Malabsorption Syndromes -->
+        <section id="malabsorption">
+            <h2 class="section-title">Part 3: Malabsorption Syndromes</h2>
+            
+            <div class="question-card" data-correct="b">
+                <p class="question-text">A patient is unable to digest milk products and experiences bloating and diarrhea after consuming them... results in an osmotic diarrhea. Why does this type of diarrhea typically subside with fasting?</p>
+                <label class="option"><input type="radio" name="q2" class="hidden">The diarrhea is caused by bacterial enterotoxins, which are cleared from the gut during fasting.</label>
+                <label class="option"><input type="radio" name="q2" class="hidden">The unabsorbed luminal solutes causing the osmotic pull are no longer being ingested.</label>
+                <label class="option"><input type="radio" name="q2" class="hidden">Fasting reduces the secretion of hormones from Gl tumors that drive fluid loss.</label>
+                <label class="option"><input type="radio" name="q2" class="hidden">Fasting allows the damaged intestinal mucosa to heal and regenerate the enzyme.</label>
+                <button class="btn btn-show">Show Answer</button>
+            </div>
+
+            <div class="question-card" data-correct="a">
+                <p class="question-text">A patient diagnosed with Celiac disease has a duodenal biopsy taken. Which set of microscopic features would be expected?</p>
+                <label class="option"><input type="radio" name="q3" class="hidden">Villous atrophy, crypt hyperplasia, and increased intraepithelial lymphocytes</label>
+                <label class="option"><input type="radio" name="q3" class="hidden">Mucosal inflammation with crypt abscesses and pseudopolyp formation</label>
+                <label class="option"><input type="radio" name="q3" class="hidden">Foamy macrophages in the lamina propria compressing lacteals</label>
+                <label class="option"><input type="radio" name="q3" class="hidden">Normal villi, transmural inflammation, and non-caseating granulomas</label>
+                <button class="btn btn-show">Show Answer</button>
+            </div>
+        </section>
+
+        <!-- Section 4: Infectious & Inflammatory Disorders -->
+        <section id="inflammatory">
+            <h2 class="section-title">Part 4: Infectious & Inflammatory Disorders</h2>
+
+            <div class="question-card" data-correct="a">
+                <p class="question-text">A patient on long-term antibiotic therapy in the hospital develops fever and profuse, watery diarrhea. Colonoscopy reveals yellow-green false membranes on the mucosal surface. What is the underlying cause?</p>
+                <label class="option"><input type="radio" name="q6" class="hidden">Toxin production by Clostridium difficile</label>
+                <label class="option"><input type="radio" name="q6" class="hidden">Viral damage to the mucosal epithelium by Rotavirus</label>
+                <label class="option"><input type="radio" name="q6" class="hidden">Autoimmune-mediated damage triggered by gluten</label>
+                <label classs="option"><input type="radio" name="q6" class="hidden">Acute necrotizing inflammation in a premature neonate</label>
+                <button class="btn btn-show">Show Answer</button>
+            </div>
+
+            <div class="question-card" data-correct="c">
+                <p class="question-text">Which of the following histopathological findings is most characteristic of Crohn's disease but not typically seen in Ulcerative Colitis?</p>
+                <label class="option"><input type="radio" name="q7" class="hidden">Inflammation limited to the mucosal layer</label>
+                <label class="option"><input type="radio" name="q7" class="hidden">Crypt abscesses with neutrophil accumulation</label>
+                <label class="option"><input type="radio" name="q7" class="hidden">Non-caseating granulomas and transmural inflammation</label>
+                <label class="option"><input type="radio" name="q7" class="hidden">Pseudopolyp formation in the colonic mucosa</label>
+                <button class="btn btn-show">Show Answer</button>
+            </div>
+        </section>
+
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const questionCards = document.querySelectorAll('.question-card');
+            const resetAllBtn = document.getElementById('resetAllBtn');
+
+            questionCards.forEach(card => {
+                const options = card.querySelectorAll('.option');
+                const showBtn = card.querySelector('.btn-show');
+                const correctOptionValue = card.dataset.correct;
+                // Find the index of the correct option
+                const correctOptionIndex = correctOptionValue.charCodeAt(0) - 'a'.charCodeAt(0);
+                let selectedOption = null;
+
+                options.forEach((option, index) => {
+                    option.addEventListener('click', () => {
+                        // Remove 'selected' from siblings in the same card
+                        options.forEach(opt => opt.classList.remove('selected'));
+                        // Add 'selected' to clicked option
+                        option.classList.add('selected');
+                        selectedOption = option;
+                    });
+                });
+
+                showBtn.addEventListener('click', () => {
+                    // Remove any previous feedback
+                    options.forEach(opt => {
+                        opt.classList.remove('correct', 'incorrect');
+                    });
+
+                    // Show correct answer
+                    if (options[correctOptionIndex]) {
+                        options[correctOptionIndex].classList.add('correct');
+                    }
+
+                    // Show incorrect if user selected one
+                    if (selectedOption && selectedOption !== options[correctOptionIndex]) {
+                        selectedOption.classList.add('incorrect');
+                    }
+                });
+            });
+
+            resetAllBtn.addEventListener('click', () => {
+                questionCards.forEach(card => {
+                    const options = card.querySelectorAll('.option');
+                    options.forEach(opt => {
+                        opt.classList.remove('selected', 'correct', 'incorrect');
+                        const radio = opt.querySelector('input[type="radio"]');
+                        if (radio) radio.checked = false;
+                    });
+                });
+            });
+            
+            // Handle nav link smooth scrolling
+            document.querySelectorAll('.nav-link').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    const targetElement = document.querySelector(this.getAttribute('href'));
+                    if (targetElement) {
+                        targetElement.scrollIntoView({
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+        });
+    </script>
+
+</body>
+</html>
